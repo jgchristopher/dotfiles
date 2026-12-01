@@ -254,7 +254,7 @@ scope = "allWorkspaces"
 showFooter = true
 
 [workspaceBar]
-autoHide = true
+autoHide = false
 autoHideHideDelayMilliseconds = 0.0
 autoHideRevealDelayMilliseconds = 0.0
 backgroundOpacity = 0.1
@@ -1650,7 +1650,7 @@ binding = "Unassigned"
 id = "removeWindowMark"
 
 [[hotkeys]]
-binding = "Unassigned"
+binding = "Control+Option+Shift+B"
 id = "toggleWorkspaceBarVisibility"
 
 [[hotkeys]]
