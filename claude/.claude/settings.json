@@ -113,7 +113,7 @@
           },
           {
             "type": "command",
-            "command": "test -x ~/gitprojects/claude-skills/scripts/sync-clones.sh && ~/gitprojects/claude-skills/scripts/sync-clones.sh --local-only --fast >/dev/null 2>&1 || true",
+            "command": "test -x ~/gitprojects/claude-skills/scripts/session-sync.sh && ~/gitprojects/claude-skills/scripts/session-sync.sh || true",
             "timeout": 10000
           }
         ]
