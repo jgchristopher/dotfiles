@@ -1,6 +1,50 @@
 {
-  "defaultProvider": "amazon-bedrock",
-  "defaultModel": "us.anthropic.claude-opus-4-8-v1:0",
-  "defaultThinkingLevel": "high",
-  "lastChangelogVersion": "0.79.0"
+  "lastChangelogVersion": "1.10.0",
+  "defaultProvider": "openai-codex",
+  "defaultModel": "gpt-6.2-sol",
+  "packages": [
+    "../../.local/share/riker/packages/riker",
+    "npm:@nicknisi/pi-turn-timer@0.2.2",
+    "npm:@nicknisi/pi-session-name",
+    "npm:@nicknisi/pi-composer@1.0.2",
+    "npm:@nicknisi/pi-stash@0.2.3",
+    "npm:@nicknisi/pi-save-md@0.1.4",
+    "npm:@nicknisi/pi-btw@0.3.11",
+    "npm:@nicknisi/pi-answer@0.4.2",
+    "npm:@nicknisi/pi-ask-user-question@0.2.0",
+    "npm:@nicknisi/pi-be-delusional@0.1.2",
+    "npm:@nicknisi/pi-checkpoint@0.3.1",
+    "npm:@nicknisi/pi-handoff@0.2.1",
+    "npm:@nicknisi/pi-heads-up@0.4.2",
+    "npm:@nicknisi/pi-recap@0.1.18"
+  ],
+  "extensionChangelogVersions": {
+    "{\"source\":\"npm:pi-bedrock-mantle\",\"scope\":\"user\"}": "1.1.0",
+    "{\"source\":\"../../.local/share/riker/packages/riker\",\"scope\":\"user\"}": "0.98.0",
+    "{\"source\":\"npm:@nicknisi/pi-turn-timer@0.2.2\",\"scope\":\"user\"}": "0.2.2",
+    "{\"source\":\"npm:@nicknisi/pi-session-name\",\"scope\":\"user\"}": "0.5.3",
+    "{\"source\":\"npm:@nicknisi/pi-composer@1.0.2\",\"scope\":\"user\"}": "1.0.2",
+    "{\"source\":\"npm:@nicknisi/pi-stash@0.2.3\",\"scope\":\"user\"}": "0.2.3",
+    "{\"source\":\"npm:@nicknisi/pi-save-md@0.1.4\",\"scope\":\"user\"}": "0.1.4",
+    "{\"source\":\"npm:@nicknisi/pi-btw@0.3.11\",\"scope\":\"user\"}": "0.3.11",
+    "{\"source\":\"npm:@nicknisi/pi-answer@0.4.2\",\"scope\":\"user\"}": "0.4.2",
+    "{\"source\":\"npm:@nicknisi/pi-be-delusional@0.1.2\",\"scope\":\"user\"}": "0.1.2",
+    "{\"source\":\"npm:@nicknisi/pi-checkpoint@0.3.1\",\"scope\":\"user\"}": "0.3.1",
+    "{\"source\":\"npm:@nicknisi/pi-handoff@0.2.1\",\"scope\":\"user\"}": "0.2.1",
+    "{\"source\":\"npm:@nicknisi/pi-heads-up@0.4.2\",\"scope\":\"user\"}": "0.4.2",
+    "{\"source\":\"npm:@nicknisi/pi-recap@0.1.18\",\"scope\":\"user\"}": "0.1.18"
+  },
+  "enabledModels": [
+    "openai-codex/gpt-6.3-astra",
+    "openai-codex/gpt-6.2-sol",
+    "openai-codex/gpt-6.2-astra",
+    "openai-codex/gpt-6.1-sol",
+    "openai-codex/gpt-6.1-terra",
+    "openai-codex/gpt-6-sol",
+    "openai-codex/gpt-6-astra",
+    "openai-codex/gpt-6-luna",
+    "openai-codex/gpt-5.6-sol",
+    "openai-codex/gpt-5.6-terra",
+    "openai-codex/gpt-5.6-luna"
+  ]
 }

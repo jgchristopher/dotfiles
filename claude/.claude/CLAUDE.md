@@ -1,5 +1,19 @@
 # Claude Settings
 
+## Shared context: jcOS
+
+Use `~/Obsidian/jcOS` as the shared context and memory across all sessions,
+regardless of the working directory.
+
+At session start:
+- Run `pgrep -x Obsidian`. If it isn't running, flag possible staleness and
+  avoid vault edits.
+- Read the [jcOS instructions](obsidian://open?vault=jcos&file=CLAUDE) at
+  `~/Obsidian/jcOS/CLAUDE.md` unless they were already loaded as project context.
+- Read the [memory index](obsidian://open?vault=jcos&file=Memory%2FMEMORY) at
+  `~/Obsidian/jcOS/Memory/MEMORY.md` and load only the linked memories relevant
+  to the task.
+
 ## General Guidelines
 
 Don't open with agreement platitudes such as "You're absolutely right". Talk like

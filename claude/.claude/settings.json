@@ -101,7 +101,7 @@
     ],
     "defaultMode": "auto"
   },
-  "model": "fable",
+  "model": "opus",
   "hooks": {
     "SessionStart": [
       {
@@ -115,6 +115,15 @@
             "type": "command",
             "command": "test -x ~/gitprojects/claude-skills/scripts/sync-clones.sh && ~/gitprojects/claude-skills/scripts/sync-clones.sh --local-only --fast >/dev/null 2>&1 || true",
             "timeout": 10000
+          }
+        ]
+      },
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/bin/sh -c 'rex __internal session-start --agent claude --feature-session-naming=false 2>/dev/null || true'",
+            "timeout": 5
           }
         ]
       }
@@ -147,7 +156,8 @@
     "sessions@sessions": true,
     "content@nicknisi": true,
     "sources@nicknisi": true,
-    "slack@claude-plugins-official": true
+    "slack@claude-plugins-official": true,
+    "trajectory@trajectory": true
   },
   "extraKnownMarketplaces": {
     "nicknisi": {
@@ -173,6 +183,12 @@
       "source": {
         "source": "directory",
         "path": "/Users/johnchristopher/.local/share/sessions"
+      }
+    },
+    "trajectory": {
+      "source": {
+        "source": "directory",
+        "path": "/Users/johnchristopher/.trajectory/claude-marketplace"
       }
     }
   },
