@@ -30,7 +30,8 @@ if [[ ! "$url" =~ ^fleet://switch/([0-9]+)$ ]]; then
 fi
 pane="%${BASH_REMATCH[1]}"
 
-if ! session=$(tmux display-message -p -t "$pane" '#{session_name}' 2>/dev/null); then
+# display-message exits 0 with empty output for an unknown pane, so check both.
+if ! session=$(tmux display-message -p -t "$pane" '#{session_name}' 2>/dev/null) || [[ -z "$session" ]]; then
   log "switch $pane: no such pane"
   exit 0
 fi
