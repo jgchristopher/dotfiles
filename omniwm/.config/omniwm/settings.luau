@@ -302,8 +302,10 @@ local settings: OmniWMSettings = {
     },
     appearance = {
         tabRailAppIcons = false,
+        tabRailMode = "reserved",
     },
     borders = {
+        aboveWindows = false,
         color = {
             alpha = 0.8,
             blue = 0.9686,
@@ -315,6 +317,11 @@ local settings: OmniWMSettings = {
             enabled = true,
             opacity = 0.7,
             radius = 10,
+        },
+        inactiveWindowDimming = {
+            direction = "dark",
+            enabled = false,
+            strength = 0.05,
         },
         width = 3,
     },
@@ -372,6 +379,8 @@ local settings: OmniWMSettings = {
         animationSpeed = 1,
         animationsEnabled = true,
         defaultLayoutType = "dwindle",
+        focusBorderFadeIn = false,
+        focusBorderFadeInDuration = 0.12,
         hotkeysEnabled = true,
         hyperKeyModifiers = "Control+Option+Shift+Command",
         ipcEnabled = true,
@@ -389,6 +398,7 @@ local settings: OmniWMSettings = {
         dwindleGroupDragAcrossDisplays = "group",
         fingerCount = 3,
         invertDirection = true,
+        mouseResizeModifier = "off",
         mouseWheelSensitivity = 1,
         overviewGestureEnabled = false,
         overviewGestureFingerCount = 4,
@@ -416,6 +426,7 @@ local settings: OmniWMSettings = {
             "com.raycast.macos",
             "com.apple.SSMenuAgent",
         },
+        nativeMenuBundleIDs = {},
         rehideIntervalSeconds = 5,
     },
     hotkeys = {
@@ -709,7 +720,15 @@ local settings: OmniWMSettings = {
         },
         {
             binding = "Unassigned",
-            id = "centerColumn",
+            id = "alignColumn.left",
+        },
+        {
+            binding = "Unassigned",
+            id = "alignColumn.center",
+        },
+        {
+            binding = "Unassigned",
+            id = "alignColumn.right",
         },
         {
             binding = "Unassigned",
@@ -1373,11 +1392,19 @@ local settings: OmniWMSettings = {
         },
         {
             binding = "Unassigned",
+            id = "openCommunity",
+        },
+        {
+            binding = "Unassigned",
             id = "setWindowMark",
         },
         {
             binding = "Unassigned",
             id = "removeWindowMark",
+        },
+        {
+            binding = "Unassigned",
+            id = "toggleInactiveDimming",
         },
         {
             binding = "Control+Option+Shift+B",
@@ -1703,6 +1730,7 @@ local settings: OmniWMSettings = {
             yOffset = 0,
         },
     },
+    monitorBorderOverrides = {},
     monitorDwindleOverrides = {},
     monitorGapOverrides = {},
     monitorNiriOverrides = {},
@@ -1748,6 +1776,7 @@ local settings: OmniWMSettings = {
         moveWindowStacksIntoColumn = true,
         overscrollVisibleStripPercent = 5,
         resizeStepPercent = 5,
+        showSharedEdgePreviews = false,
         shrinkToFit = false,
         singleWindowFit = "fill",
         visibleContainerCount = 2,
@@ -1841,6 +1870,7 @@ local settings: OmniWMSettings = {
         labels = {},
     },
     shellPermissions = {
+        links = {},
         programs = {},
         services = {
             lyrics = true,
